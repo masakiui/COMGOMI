@@ -1,0 +1,178 @@
+/* ===== 基本設定 ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #F7F4EE;
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* ===== コンテナ（中央寄せ） ===== */
+.container {
+    max-width: 1100px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== ヘッダー ===== */
+header {
+    background-color: #0f2a1f;
+    color: #F5F5F5;
+    padding: 15px 0;
+}
+
+/* ←ここが一番重要（縦並びに変更） */
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* ロゴ */
+.logo {
+    margin: 10px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ナビ（横並び中央） */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* リンク */
+nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #c9a96a;
+    color: #0f2a1f;
+}
+
+/* ===== 見出し ===== */
+h1, h2{
+    color: #C8A96A;
+    margin-bottom: 10px;
+    text-align: center;
+}
+h3{
+    color: #0D0D0D;
+    margin-bottom: 10px;
+    text-align: center;
+}
+/* ===== セクション ===== */
+section {
+    margin: 60px 0;
+}
+
+/* ===== ボタン ===== */
+.btn {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #000000;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffd700;
+}
+
+/* ===== カード ===== */
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #d4af37;
+    margin-bottom: 20px;
+}
+
+/* カード横並び（PC） */
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+/* ===== 画像 ===== */
+img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* ===== フッター ===== */
+footer {
+    background-color: #3A2F28;
+    color: #EDE6DD;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* SNS */
+.sns {
+    margin-top: 10px;
+}
+
+.sns a {
+    color: #EDE6DD;
+    font-size: 20px;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.sns a:hover {
+    opacity: 0.6;
+}
+
+/* ===== レスポンシブ ===== */
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
+
+/* 小さいスマホ */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+}
